@@ -1,0 +1,7 @@
+Finding_ID,Category,OWASP_Mapping,Severity,Retest_Status,Recommended_Owner,Target_Control
+VB-01,SQL Injection (Authentication),A03: Injection,Critical,Pending Retest,Backend Team,Parameterized queries & rate limiting
+VB-02,IDOR / Broken Object-Level AuthZ,A01: Broken Access Control,High,Pending Retest,API Team,Server-side ownership validation
+VB-03,Path Traversal & File Upload Chain,A01 / A04: Insecure Design,Critical,Pending Retest,Platform / Backend,UUID filenames & isolated non-exec storage
+VB-04,AuthN/AuthZ Client-Cookie Trust,A01 / A07: Auth Failures,High,Pending Retest,Auth Team,Server-side RBAC & signed cookies
+VB-05,Reflected & Stored XSS,A03: Injection,Medium-High,Pending Retest,Frontend Team,Output encoding & strict CSP
+VB-06,OS Command Injection Pattern,A03: Injection,Critical,Pending Retest,Backend Team,Parameterized APIs without shell invocation
